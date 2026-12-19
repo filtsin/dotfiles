@@ -94,8 +94,7 @@ return {
                     ['<Tab>'] = tab_mapping(),
                     ['<S-Tab>'] = shift_tab_mapping(),
                     ['<C-e>'] = cmp.mapping.close(),
-                    ['<C-l>'] = snippet_forward(),
-                    ['<C-h>'] = snippet_backward(),
+                    ['<C-n>'] = snippet_forward(),
                 },
                 formatting = {
                     format = require('lspkind').cmp_format({
